@@ -6,4 +6,3 @@ This is the OnlineNES page.
 
 - [MEGA GIANT Super Mario Bros](https://claudianasf-svg.github.io/OnlineNES/roms/SuperMarioBrosPatched.html)
 - [Donkey Kong Jr.](https://claudianasf-svg.github.io/OnlineNES/roms/DonkeyKongJr.html)
-
