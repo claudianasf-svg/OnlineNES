@@ -1,6 +1,6 @@
-# What is this? 🤔
+# O que é isso? 🤔
 
-This is the OnlineNES page.
+Esta é a página do OnlineNES.
 
 ## ROMs
 
