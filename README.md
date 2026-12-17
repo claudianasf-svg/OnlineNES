@@ -1,4 +1,4 @@
-#  O que é isso? 🤔
+# O que é isso? 🤔
 
 Esta é a página do OnlineNES, onde você pode jogar e baixar clássicos do Nintendo Entertainment System (NES) diretamente no navegador!
 
